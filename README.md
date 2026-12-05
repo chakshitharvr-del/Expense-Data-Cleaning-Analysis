@@ -55,3 +55,17 @@ py test_project.py
 
 ## Output
 The project generates a cleaned CSV file and a category-wise expense bar chart.
+## Observations
+
+- Food was the highest spending category in the sample dataset.
+- Duplicate records were successfully removed.
+- Missing expense amounts were replaced using the median value.
+- Missing categories were replaced with "Others".
+- The cleaned dataset contains no missing values or duplicate records.
+
+## Limitations
+
+- The dataset is fictional and contains only 15 records.
+- Median imputation may not always represent the actual missing expense.
+- The analysis focuses on basic descriptive statistics and does not include expense forecasting.
+- The results may differ when applied to larger, real-world datasets.
